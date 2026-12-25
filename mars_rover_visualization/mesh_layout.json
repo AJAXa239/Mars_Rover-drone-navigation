@@ -1,0 +1,1217 @@
+[
+  {
+    "geom": "chassis_vis",
+    "mesh": "CHASSIS",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/CHASSIS.obj",
+    "position": [
+      0.09002000000000075,
+      5.204170427930421e-17,
+      2.17938
+    ],
+    "rotation_wxyz": [
+      1.0,
+      6.971181752136819e-18,
+      -1.8543948422021257e-17,
+      -4.191194063033475e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "differential_vis",
+    "mesh": "CenterDifferential",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/CenterDifferential.obj",
+    "position": [
+      0.09002000000000046,
+      -2.949029909160572e-17,
+      2.17938
+    ],
+    "rotation_wxyz": [
+      1.0,
+      -1.411186159682049e-17,
+      -4.739222355028316e-18,
+      -1.4649526733912224e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "rocker_left_vis",
+    "mesh": "Left_Rocker",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Left_Rocker.obj",
+    "position": [
+      0.09001999999999943,
+      -2.3314683517128287e-15,
+      2.179380000000001
+    ],
+    "rotation_wxyz": [
+      1.0,
+      2.5647701133568256e-17,
+      -3.8357741145460445e-17,
+      -2.8674900879186637e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "bogie_left_vis",
+    "mesh": "Left_Bogie",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Left_Bogie.obj",
+    "position": [
+      0.09002000000000249,
+      -5.10702591327572e-15,
+      2.179380000000003
+    ],
+    "rotation_wxyz": [
+      1.0,
+      3.137285842711106e-17,
+      -7.209279524229762e-17,
+      5.36835867421897e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "steer_left_rear_vis",
+    "mesh": "Steer_LeftRear",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Steer_LeftRear.obj",
+    "position": [
+      0.09002000000000021,
+      0.0,
+      2.17938
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "wheel_left_rear_vis",
+    "mesh": "Wheel_LeftRear",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Wheel_LeftRear.obj",
+    "position": [
+      0.09002000000000421,
+      -3.9968028886505635e-15,
+      2.1793800000000036
+    ],
+    "rotation_wxyz": [
+      1.0,
+      1.1596910785602323e-17,
+      -4.2695845816226766e-17,
+      1.1984802818569047e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "wheel_left_middle_vis",
+    "mesh": "Wheel_LeftMiddle",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Wheel_LeftMiddle.obj",
+    "position": [
+      0.09002000000000006,
+      -1.9984014443252818e-15,
+      2.179380000000002
+    ],
+    "rotation_wxyz": [
+      1.0,
+      -7.480930428644294e-18,
+      9.134222522740389e-19,
+      -2.232733655908358e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "steer_left_front_vis",
+    "mesh": "Steer_LeftFront",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Steer_LeftFront.obj",
+    "position": [
+      0.09001999999999999,
+      1.1102230246251565e-16,
+      2.17938
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "wheel_left_front_vis",
+    "mesh": "Wheel_LeftFront",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Wheel_LeftFront.obj",
+    "position": [
+      0.09001999999999577,
+      -3.9968028886505635e-15,
+      2.1793800000000036
+    ],
+    "rotation_wxyz": [
+      1.0,
+      -1.4066857025517343e-17,
+      1.6318894873100092e-17,
+      -1.3279568882546975e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "rocker_right_vis",
+    "mesh": "Right_Rocker",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Right_Rocker.obj",
+    "position": [
+      0.09001999999999932,
+      2.55351295663786e-15,
+      2.179380000000001
+    ],
+    "rotation_wxyz": [
+      1.0,
+      9.885910796673143e-18,
+      -3.307555871514634e-17,
+      -1.7793167619035507e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "bogie_right_vis",
+    "mesh": "Right_Bogie",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Right_Bogie.obj",
+    "position": [
+      0.09002000000000238,
+      4.884981308350689e-15,
+      2.179380000000003
+    ],
+    "rotation_wxyz": [
+      1.0,
+      -5.18006512458946e-17,
+      -3.781179388634482e-17,
+      9.5436481878409e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "steer_right_rear_vis",
+    "mesh": "Steer_RightRear",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Steer_RightRear.obj",
+    "position": [
+      0.09002000000000021,
+      0.0,
+      2.17938
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "wheel_right_rear_vis",
+    "mesh": "Wheel_RightRear",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Wheel_RightRear.obj",
+    "position": [
+      0.09002000000000376,
+      3.3306690738754696e-15,
+      2.1793800000000036
+    ],
+    "rotation_wxyz": [
+      1.0,
+      2.5207112733406445e-17,
+      -3.3453923003582544e-17,
+      1.5987464715546883e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "wheel_right_middle_vis",
+    "mesh": "Wheel_RightMiddle",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Wheel_RightMiddle.obj",
+    "position": [
+      0.09002000000000006,
+      1.9984014443252818e-15,
+      2.179380000000002
+    ],
+    "rotation_wxyz": [
+      1.0,
+      1.383620781101711e-17,
+      -1.91434322791085e-17,
+      -1.8581957172287265e-20
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "steer_right_front_vis",
+    "mesh": "Steer_RightFront",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Steer_RightFront.obj",
+    "position": [
+      0.09001999999999954,
+      4.440892098500626e-16,
+      2.1793800000000005
+    ],
+    "rotation_wxyz": [
+      1.0,
+      1.1502599875522153e-17,
+      -6.377321913772557e-19,
+      8.673617379884032e-19
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "wheel_right_front_vis",
+    "mesh": "Wheel_RightFront",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Wheel_RightFront.obj",
+    "position": [
+      0.09001999999999621,
+      3.774758283725532e-15,
+      2.1793800000000036
+    ],
+    "rotation_wxyz": [
+      1.0,
+      1.3583803966130177e-17,
+      2.9629849899968415e-17,
+      2.298262160423077e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "rsm_az_vis",
+    "mesh": "RSM",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/RSM.obj",
+    "position": [
+      1.5212580659062875,
+      -1.1139392755146096,
+      2.179379999999999
+    ],
+    "rotation_wxyz": [
+      -0.002876326136141203,
+      1.5330609186502847e-18,
+      -6.681631744498741e-19,
+      0.9999958633654233
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "rsm_el_vis",
+    "mesh": "RSM_Head",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/RSM_Head.obj",
+    "position": [
+      0.10014568360989817,
+      -1.1221182582424944,
+      3.7573697720969337
+    ],
+    "rotation_wxyz": [
+      1.2602903355117243e-05,
+      0.9999863093958362,
+      0.0028789519273785713,
+      -0.004369496293817062
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "hga_az_vis",
+    "mesh": "HGA_AZ",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/HGA_AZ.obj",
+    "position": [
+      -0.1538213451035214,
+      -0.14990034078511077,
+      2.17938
+    ],
+    "rotation_wxyz": [
+      0.9762961365169627,
+      -6.13646245966064e-18,
+      8.696544822058305e-17,
+      -0.21643903026499647
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "hga_el_vis",
+    "mesh": "HGA_EL",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/HGA_EL.obj",
+    "position": [
+      -0.02106350524499448,
+      0.13480065430014443,
+      1.9159955366687376
+    ],
+    "rotation_wxyz": [
+      0.9019802342776508,
+      0.3736118348639158,
+      -0.0828275153499668,
+      -0.19996363800202055
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "ra_link1_vis",
+    "mesh": "Arm_LINK_1",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Arm_LINK_1.obj",
+    "position": [
+      0.09001999999999444,
+      -1.887379141862766e-15,
+      2.1793800000000014
+    ],
+    "rotation_wxyz": [
+      1.0,
+      1.8414062776849476e-18,
+      1.6813828238595736e-17,
+      -1.7091229046637016e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "ra_link2_vis",
+    "mesh": "Arm_LINK_2",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Arm_LINK_2.obj",
+    "position": [
+      0.3535834015281458,
+      -1.3877787807814457e-15,
+      1.010562284156901
+    ],
+    "rotation_wxyz": [
+      0.9004471023526767,
+      -2.2860396133649007e-17,
+      -0.4349655341112308,
+      -1.7312239861544007e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "ra_link3_vis",
+    "mesh": "Arm_LINK_3",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Arm_LINK_3.obj",
+    "position": [
+      4.094590905099231,
+      -1.5543122344752192e-15,
+      2.868693123044092
+    ],
+    "rotation_wxyz": [
+      0.15359327036966064,
+      2.74716966084975e-19,
+      0.9881341545039076,
+      -2.1733479595628755e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "ra_link4_vis",
+    "mesh": "Arm_LINK_4",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Arm_LINK_4.obj",
+    "position": [
+      4.094590905099228,
+      -1.1657341758564144e-15,
+      2.8686931230440926
+    ],
+    "rotation_wxyz": [
+      0.15359327036966058,
+      9.736707655531201e-17,
+      0.9881341545039076,
+      -5.605792512195798e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "ra_link5_vis",
+    "mesh": "Arm_LINK_5",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Arm_LINK_5.obj",
+    "position": [
+      4.094590905099231,
+      -9.43689570931383e-16,
+      2.8686931230440935
+    ],
+    "rotation_wxyz": [
+      0.15359327036966067,
+      3.4112176871985135e-18,
+      0.9881341545039076,
+      1.6600013722238757e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "turret_vis",
+    "mesh": "Turret",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/Turret.obj",
+    "position": [
+      4.094590905099233,
+      -9.992007221626409e-16,
+      2.868693123044093
+    ],
+    "rotation_wxyz": [
+      0.1535932703696605,
+      -3.6191025430746635e-17,
+      0.9881341545039076,
+      6.8719368280255655e-18
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "corer_feed_vis",
+    "mesh": "AbradingBitInTurretAtZeroFeed",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/AbradingBitInTurretAtZeroFeed.obj",
+    "position": [
+      1.4903337409234159,
+      0.2724000000000001,
+      2.02131203111202
+    ],
+    "rotation_wxyz": [
+      0.15359327036966056,
+      -1.8020869322602046e-19,
+      0.9881341545039076,
+      -5.711886343422852e-20
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "stabilizer_far_vis",
+    "mesh": "StabilizerFarInTurret",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/StabilizerFarInTurret.obj",
+    "position": [
+      1.4903337409234156,
+      0.27240000000000003,
+      2.021312031112019
+    ],
+    "rotation_wxyz": [
+      0.1535932703696605,
+      -5.929681395608318e-22,
+      0.9881341545039076,
+      -3.4362408559750683e-22
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "stabilizer_near_vis",
+    "mesh": "StabilizerNearInTurret",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/StabilizerNearInTurret.obj",
+    "position": [
+      1.4903337409234156,
+      0.2724000000000001,
+      2.0213120311120205
+    ],
+    "rotation_wxyz": [
+      0.15359327036966067,
+      2.9139599771422877e-23,
+      0.9881341545039076,
+      7.520611881737596e-24
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "watson_cap_vis",
+    "mesh": "WATSON_Camera_Cap",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/WATSON_Camera_Cap.obj",
+    "position": [
+      4.0945909050992295,
+      -2.1094237467877974e-15,
+      2.868693123044092
+    ],
+    "rotation_wxyz": [
+      0.15359327036966053,
+      -5.1809509256811126e-18,
+      0.9881341545039076,
+      4.4519193473919715e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "sherloc_cap_vis",
+    "mesh": "ContextImager_Cap",
+    "vehicle": "rover",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/ContextImager_Cap.obj",
+    "position": [
+      4.0945909050992295,
+      -1.887379141862766e-15,
+      2.8686931230440935
+    ],
+    "rotation_wxyz": [
+      0.15359327036966064,
+      2.875331219894278e-17,
+      0.9881341545039075,
+      5.433488252406552e-17
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vehicle_origin": [
+      0.0,
+      0.0,
+      1.046
+    ]
+  },
+  {
+    "geom": "solar_panel_visual",
+    "mesh": "solar_panel",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/solar_panel.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "main_body_visual",
+    "mesh": "main_body",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/main_body.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "landing_leg_1_visual",
+    "mesh": "landing_leg_1",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/landing_leg_1.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "landing_leg_2_visual",
+    "mesh": "landing_leg_2",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/landing_leg_2.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "landing_leg_3_visual",
+    "mesh": "landing_leg_3",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/landing_leg_3.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "landing_leg_4_visual",
+    "mesh": "landing_leg_4",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/landing_leg_4.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "structure_09_visual",
+    "mesh": "structure_09",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/structure_09.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "structure_10_visual",
+    "mesh": "structure_10",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/structure_10.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "structure_24_visual",
+    "mesh": "structure_24",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/structure_24.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "structure_25_visual",
+    "mesh": "structure_25",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/structure_25.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "structure_26_visual",
+    "mesh": "structure_26",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/structure_26.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "structure_27_visual",
+    "mesh": "structure_27",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/structure_27.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "upper_rotor_visual",
+    "mesh": "upper_rotor",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/upper_rotor.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  },
+  {
+    "geom": "lower_rotor_visual",
+    "mesh": "lower_rotor",
+    "vehicle": "drone",
+    "file": "/home/ajay/mars_rover_ws/src/perseverance_mujoco/models/assets/drone/ingenuity_parts/lower_rotor.stl",
+    "position": [
+      0.0,
+      2.0,
+      0.879
+    ],
+    "rotation_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "vehicle_origin": [
+      0.0,
+      2.0,
+      0.879
+    ]
+  }
+]

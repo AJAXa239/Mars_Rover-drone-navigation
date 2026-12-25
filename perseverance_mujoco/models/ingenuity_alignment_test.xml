@@ -1,0 +1,22 @@
+
+<mujoco model="ingenuity_alignment_test">
+  <compiler angle="radian" meshdir="assets"/>
+  <asset><mesh name="upper_rotor" file="drone/ingenuity_parts/upper_rotor.stl" scale="0.001 0.001 0.001"/>
+<mesh name="lower_rotor" file="drone/ingenuity_parts/lower_rotor.stl" scale="0.001 0.001 0.001"/>
+<mesh name="solar_panel" file="drone/ingenuity_parts/solar_panel.stl" scale="0.001 0.001 0.001"/>
+<mesh name="main_body" file="drone/ingenuity_parts/main_body.stl" scale="0.001 0.001 0.001"/>
+<mesh name="landing_leg_1" file="drone/ingenuity_parts/landing_leg_1.stl" scale="0.001 0.001 0.001"/>
+<mesh name="landing_leg_2" file="drone/ingenuity_parts/landing_leg_2.stl" scale="0.001 0.001 0.001"/>
+<mesh name="landing_leg_3" file="drone/ingenuity_parts/landing_leg_3.stl" scale="0.001 0.001 0.001"/>
+<mesh name="landing_leg_4" file="drone/ingenuity_parts/landing_leg_4.stl" scale="0.001 0.001 0.001"/></asset>
+  <worldbody>
+    <body name="test_body"><geom name="g_upper_rotor" type="mesh" mesh="upper_rotor" contype="0" conaffinity="0"/>
+<geom name="g_lower_rotor" type="mesh" mesh="lower_rotor" contype="0" conaffinity="0"/>
+<geom name="g_solar_panel" type="mesh" mesh="solar_panel" contype="0" conaffinity="0"/>
+<geom name="g_main_body" type="mesh" mesh="main_body" contype="0" conaffinity="0"/>
+<geom name="g_landing_leg_1" type="mesh" mesh="landing_leg_1" contype="0" conaffinity="0"/>
+<geom name="g_landing_leg_2" type="mesh" mesh="landing_leg_2" contype="0" conaffinity="0"/>
+<geom name="g_landing_leg_3" type="mesh" mesh="landing_leg_3" contype="0" conaffinity="0"/>
+<geom name="g_landing_leg_4" type="mesh" mesh="landing_leg_4" contype="0" conaffinity="0"/></body>
+  </worldbody>
+</mujoco>

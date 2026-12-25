@@ -1,0 +1,31 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# MuJoCo local files
+.DS_Store
+MUJOCO_LOG.TXT
+
+# Generated simulation results
+out/
+
+# NASA/JPL source assets fetched separately
+m2020-urdf-models/
+models/assets/*.obj
+models/assets/M2020_Rover_Texture.png
+
+# Scratch scenes
+models/_*.xml
+_to_delete/
+
+# Local backups
+*.bak
+*.bak_*
+*.backup
+*.backup_*
+*.before_*
+*.live_backup
+*.south_*_backup
+*.backup_before_*
