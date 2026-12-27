@@ -32,12 +32,16 @@ The main objective is to demonstrate how an aerial scout can survey terrain befo
 ### MuJoCo Simulation
 
 <!-- Replace with your own MuJoCo screenshot -->
-## Survey
+## Survey – Ingenuity Terrain Reconnaissance
+The Ingenuity helicopter performs an aerial survey of the simulated Martian terrain, exploring the surrounding environment and collecting terrain elevation data. 
+This information is used to build a terrain representation that helps identify obstacles and assess the traversability of the rover's planned route.
 ![MuJoCo Simulation](images/Rover2.gif)
 
 *Perseverance rover and Ingenuity operating in the simulated Martian environment.*
 
-## Rover Navigation
+## Rover Navigation – Autonomous Path Planning
+After the aerial survey is completed, the Perseverance rover autonomously navigates through the simulated Martian environment. 
+Using the terrain data collected by Ingenuity, the navigation system plans a safe route while considering obstacles, terrain roughness, slope and elevation changes.
 <p align="left">
   <img src="images/Rover1.gif" width="800" alt="rover"/>
 </p>
