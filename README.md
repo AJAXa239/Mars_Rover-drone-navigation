@@ -39,7 +39,7 @@ The main objective is to demonstrate how an aerial scout can survey terrain befo
 
 ## Rover Navigation
 <p align="left">
-  <img src="images/Rover1.gif" length="700" alt="Talos robot car"/>
+  <img src="images/Rover1.gif" length="1000" alt="Talos robot car"/>
 </p>
 
 
