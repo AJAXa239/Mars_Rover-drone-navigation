@@ -38,8 +38,8 @@ The main objective is to demonstrate how an aerial scout can survey terrain befo
 *Perseverance rover and Ingenuity operating in the simulated Martian environment.*
 
 ## Rover Navigation
-<p align="center">
-  <img src="images/Rover1.gif" width="500" alt="Talos robot car"/>
+<p align="left">
+  <img src="images/Rover1.gif" width="600" alt="Talos robot car"/>
 </p>
 
 
