@@ -32,7 +32,8 @@ The main objective is to demonstrate how an aerial scout can survey terrain befo
 ### MuJoCo Simulation
 
 <!-- Replace with your own MuJoCo screenshot -->
-![MuJoCo Simulation](docs/images/mujoco_simulation.png)
+## Survey
+![MuJoCo Simulation](images/Rover2.gif)
 
 *Perseverance rover and Ingenuity operating in the simulated Martian environment.*
 
