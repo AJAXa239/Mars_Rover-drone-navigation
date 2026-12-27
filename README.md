@@ -40,7 +40,7 @@ The main objective is to demonstrate how an aerial scout can survey terrain befo
 ### ROS 2 RViz2 Visualization
 
 <!-- Replace with your own RViz2 screenshot -->
-![RViz2 Visualization](docs/images/rviz_visualization.png)
+![RViz2 Visualization](images/Rvizrover.gif)
 
 *ROS 2 visualization of terrain information, aerial survey paths, and rover navigation.*
 
