@@ -2,7 +2,7 @@
 
 **A physics-based Mars rover simulation with autonomous terrain-aware navigation, aerial terrain surveying, and ROS 2 visualization.**
 
-![MuJoCo](https://img.shields.io/badge/Simulation-MuJoCo-blue)
+![MuJoCo](images/Rover2.gif)
 ![ROS 2](https://img.shields.io/badge/ROS-2%20Jazzy-22314E)
 ![Python](https://img.shields.io/badge/Python-3.12-yellow)
 ![Platform](https://img.shields.io/badge/Platform-Linux%20Mint-green)
